@@ -3,9 +3,9 @@ entries:
   dns-masquerading-operator:
   - apiVersion: v2
     appVersion: v0.1.92
-    created: "2026-11-28T16:05:25.166532467Z"
+    created: "2026-11-28T16:07:44.114119309Z"
     description: A Helm chart for https://github.com/sap/dns-masquerading-operator
-    digest: 18a09eae35421a48e2212ab66042f582c6e10f622c302a49100a8cafe4b74afd
+    digest: c1f5f13c904868cf8a7c092aa4bc76839b1c2c5087138abb6af792b94c887f28
     name: dns-masquerading-operator
     type: application
     urls:
@@ -931,4 +931,4 @@ entries:
     urls:
     - https://github.com/SAP/dns-masquerading-operator-helm/releases/download/0.1.0/dns-masquerading-operator-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-28T16:05:25.165965961Z"
+generated: "2026-11-28T16:07:44.113634841Z"
